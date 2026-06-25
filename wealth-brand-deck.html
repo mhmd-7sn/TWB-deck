@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Wealth Brand — How to Turn Your Name Into a Money-Generating Asset</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --emerald-base:#054F31;
+  --emerald-deep:#03311F;
+  --emerald-card:#0A5235;
+  --emerald-line:#1A6B49;
+  --gold:#C9A84C;
+  --gold-bright:#E2C97E;
+  --gold-muted:#8A7335;
+  --cream:#F2EAD3;
+  --cream-soft:rgba(242,234,211,.72);
+  --cream-dim:rgba(242,234,211,.45);
+  --white:#FFFFFF;
+  --red-mark:#C95A4C;
+
+  --serif:'Cormorant Garamond', Georgia, serif;
+  --sans:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{background:#000;}
+body{
+  font-family:var(--sans);
+  color:var(--cream);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+
+.deck{display:flex;flex-direction:column;align-items:center;gap:24px;padding:24px;background:#0a0a0a;}
+
+.slide{
+  position:relative;
+  width:1280px;
+  height:720px;
+  background:var(--emerald-base);
+  color:var(--cream);
+  overflow:hidden;
+  page-break-after:always;
+  break-after:page;
+  box-shadow:0 20px 60px rgba(0,0,0,.4);
+}
+
+/* === Universal slide chrome === */
+.chrome-top{
+  position:absolute;top:0;left:0;right:0;height:4px;background:var(--gold);z-index:5;
+}
+.chrome-mark{
+  position:absolute;bottom:32px;left:48px;
+  font-family:var(--serif);font-style:italic;font-size:18px;
+  color:var(--gold);letter-spacing:.5px;z-index:5;
+}
+.chrome-page{
+  position:absolute;bottom:32px;right:48px;
+  font-family:var(--sans);font-size:11px;font-weight:500;
+  color:var(--cream-dim);letter-spacing:3px;z-index:5;
+}
+.eyebrow{
+  font-family:var(--sans);font-size:11px;font-weight:600;
+  letter-spacing:4px;text-transform:uppercase;
+  color:var(--gold);
+}
+.eyebrow-muted{color:var(--gold-muted);}
+
+/* ========================= SLIDE 1 — COVER ========================= */
+.cover{background:var(--emerald-deep);}
+.cover .grain{
+  position:absolute;inset:0;opacity:.07;pointer-events:none;
+  background-image:radial-gradient(var(--gold) 1px, transparent 1px);
+  background-size:3px 3px;
+}
+.cover .diagonal{
+  position:absolute;top:120px;right:-80px;width:520px;height:1px;
+  background:var(--gold);transform:rotate(-32deg);transform-origin:right center;opacity:.6;
+}
+.cover .eyebrow-top{position:absolute;top:80px;left:80px;}
+.cover .meta-right{
+  position:absolute;top:80px;right:80px;text-align:right;
+  font-family:var(--sans);font-size:11px;letter-spacing:2px;
+  color:var(--cream-dim);line-height:1.8;
+}
+.cover .meta-right b{color:var(--gold);font-weight:600;}
+.cover .title-block{
+  position:absolute;left:80px;right:80px;top:260px;
+}
+.cover .title{
+  font-family:var(--serif);font-weight:400;
+  font-size:96px;line-height:1.02;letter-spacing:-1px;
+  color:var(--white);
+}
+.cover .title .it{font-style:italic;color:var(--gold-bright);font-weight:500;}
+.cover .title .small{display:block;font-size:48px;color:var(--cream);font-weight:300;margin-top:8px;}
+.cover .lede{
+  margin-top:36px;max-width:680px;
+  font-family:var(--sans);font-size:16px;line-height:1.7;color:var(--cream-soft);font-weight:300;
+}
+.cover .signature{
+  position:absolute;bottom:90px;right:80px;text-align:right;
+}
+.cover .signature .name{
+  font-family:var(--serif);font-style:italic;font-size:24px;color:var(--gold);
+}
+.cover .signature .role{
+  font-family:var(--sans);font-size:11px;letter-spacing:3px;color:var(--cream-dim);
+  text-transform:uppercase;margin-top:6px;
+}
+
+/* ========================= SLIDE 2 — NOT FOR YOU (TIGHTENED) ========================= */
+.notfor .header{position:absolute;top:64px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:flex-end;}
+.notfor .h-title{
+  font-family:var(--serif);font-size:56px;line-height:1;color:var(--white);font-weight:400;
+}
+.notfor .h-title .strike{text-decoration:line-through;text-decoration-color:var(--red-mark);text-decoration-thickness:2px;color:var(--cream-dim);}
+.notfor .h-title .it{font-style:italic;color:var(--gold);}
+.notfor .list{
+  position:absolute;left:80px;right:80px;top:196px;
+  display:grid;grid-template-columns:28px 1fr;column-gap:24px;row-gap:0;
+}
+.notfor .num{
+  font-family:var(--serif);font-style:italic;font-size:15px;color:var(--gold-muted);
+  padding-top:11px;
+}
+.notfor .row{
+  font-family:var(--serif);font-size:23px;line-height:1.35;color:var(--cream);font-weight:400;
+  padding:9px 0 11px;border-bottom:1px solid var(--emerald-line);
+}
+.notfor .row .accent{color:var(--gold-bright);font-style:italic;}
+.notfor .footer{
+  position:absolute;bottom:76px;left:80px;right:80px;
+  font-family:var(--sans);font-size:14px;color:var(--cream-soft);letter-spacing:.3px;line-height:1.5;
+  padding-top:18px;border-top:1px solid var(--gold-muted);
+}
+.notfor .footer .keep{color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:3px;font-size:11px;margin-right:14px;}
+
+/* ========================= SLIDE 3 — REVEAL (SPACED OUT) ========================= */
+.reveal{background:var(--emerald-deep);}
+.reveal .q{
+  position:absolute;top:120px;left:80px;right:80px;
+  font-family:var(--sans);font-size:13px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);
+}
+.reveal .question{
+  position:absolute;top:170px;left:80px;right:80px;
+  font-family:var(--serif);font-weight:400;font-size:72px;line-height:1.05;color:var(--white);
+}
+.reveal .answer{
+  position:absolute;top:340px;left:80px;right:80px;
+  font-family:var(--serif);font-style:italic;font-weight:500;font-size:58px;line-height:1.1;color:var(--gold);
+}
+.reveal .answer:before{content:"";display:block;width:80px;height:1px;background:var(--gold);margin-bottom:28px;}
+.reveal .note{
+  position:absolute;bottom:80px;left:80px;right:540px;
+  font-family:var(--sans);font-size:15px;line-height:1.7;color:var(--cream-soft);font-weight:300;
+}
+.reveal .note b{color:var(--gold-bright);font-weight:500;}
+
+/* ========================= SLIDE 4 — JOURNEY ========================= */
+.journey .title{
+  position:absolute;top:80px;left:80px;
+  font-family:var(--serif);font-size:56px;color:var(--white);font-weight:400;
+}
+.journey .title .it{font-style:italic;color:var(--gold);}
+.journey .sub{
+  position:absolute;top:160px;left:80px;right:80px;
+  font-family:var(--sans);font-size:15px;color:var(--cream-soft);font-weight:300;max-width:720px;line-height:1.6;
+}
+.journey .track{
+  position:absolute;left:80px;right:80px;top:340px;
+}
+.journey .line{
+  height:1px;background:var(--gold-muted);width:100%;position:relative;
+}
+.journey .stops{
+  display:grid;grid-template-columns:repeat(7,1fr);margin-top:-8px;
+}
+.journey .stop{position:relative;padding-top:32px;}
+.journey .dot{
+  position:absolute;top:0;left:0;width:16px;height:16px;border-radius:50%;
+  background:var(--emerald-base);border:2px solid var(--gold);
+  transform:translateY(-50%);
+}
+.journey .stop.major .dot{background:var(--gold);width:20px;height:20px;}
+.journey .year{
+  font-family:var(--sans);font-size:11px;letter-spacing:2px;color:var(--gold-muted);font-weight:600;
+}
+.journey .stage{
+  font-family:var(--serif);font-size:20px;color:var(--cream);font-weight:500;line-height:1.2;margin-top:4px;
+  max-width:130px;
+}
+.journey .quote{
+  position:absolute;bottom:120px;left:80px;right:80px;
+  font-family:var(--serif);font-style:italic;font-size:28px;color:var(--gold-bright);line-height:1.4;max-width:900px;
+}
+.journey .quote:before{content:"\201C";font-size:80px;color:var(--gold);line-height:0;vertical-align:-30px;margin-right:8px;}
+
+/* ========================= SLIDE 5 — DIVIDER ========================= */
+.divider{background:var(--emerald-deep);display:flex;align-items:center;}
+.divider .wrap{padding:0 120px;width:100%;}
+.divider .label{
+  font-family:var(--sans);font-size:12px;letter-spacing:5px;color:var(--gold);text-transform:uppercase;
+}
+.divider .big{
+  font-family:var(--serif);font-weight:400;font-size:280px;line-height:.85;color:var(--gold);margin-top:24px;
+  letter-spacing:-12px;
+}
+.divider .statement{
+  margin-top:20px;font-family:var(--serif);font-size:48px;color:var(--white);line-height:1.15;font-weight:400;max-width:900px;
+}
+.divider .statement .it{font-style:italic;color:var(--cream);}
+
+/* ========================= SLIDE 6/7/8 — RULES ========================= */
+.rule .num-col{
+  position:absolute;left:80px;top:140px;width:280px;
+}
+.rule .num-label{
+  font-family:var(--sans);font-size:12px;letter-spacing:5px;color:var(--gold-muted);text-transform:uppercase;
+}
+.rule .num-big{
+  font-family:var(--serif);font-weight:400;font-size:240px;line-height:1;color:var(--gold);
+  letter-spacing:-10px;margin-top:16px;
+}
+.rule .num-rail{
+  margin-top:24px;height:1px;width:80px;background:var(--gold);
+}
+.rule .num-of{
+  font-family:var(--sans);font-size:11px;color:var(--cream-dim);letter-spacing:3px;margin-top:16px;text-transform:uppercase;
+}
+.rule .content{
+  position:absolute;right:80px;top:160px;width:680px;
+}
+.rule .dont{
+  font-family:var(--sans);font-size:13px;letter-spacing:4px;color:var(--red-mark);text-transform:uppercase;font-weight:600;
+}
+.rule .dont-line{
+  font-family:var(--serif);font-size:48px;color:var(--cream-dim);font-weight:400;line-height:1.1;margin-top:8px;
+  text-decoration:line-through;text-decoration-color:var(--red-mark);text-decoration-thickness:1px;
+}
+.rule .do{
+  margin-top:36px;
+  font-family:var(--sans);font-size:13px;letter-spacing:4px;color:var(--gold);text-transform:uppercase;font-weight:600;
+}
+.rule .do-line{
+  font-family:var(--serif);font-size:64px;color:var(--white);font-weight:500;line-height:1.05;margin-top:8px;
+}
+.rule .do-line .it{font-style:italic;color:var(--gold-bright);}
+.rule .body{
+  margin-top:36px;font-family:var(--sans);font-size:16px;line-height:1.7;color:var(--cream-soft);font-weight:300;max-width:600px;
+}
+
+/* ========================= SLIDE 9 — SYNTHESIS (CARDS FIT, RESULT MOVED) ========================= */
+.synthesis{background:var(--emerald-deep);}
+.synthesis .eyebrow-c{position:absolute;top:80px;left:80px;}
+.synthesis .h{
+  position:absolute;top:124px;left:80px;right:80px;
+  font-family:var(--serif);font-size:40px;color:var(--white);font-weight:400;
+}
+.synthesis .h .it{font-style:italic;color:var(--gold);}
+.synthesis .equation{
+  position:absolute;top:220px;left:80px;right:80px;height:260px;
+  display:flex;align-items:stretch;gap:20px;
+}
+.synthesis .term{
+  flex:1;padding:24px 22px;border:1px solid var(--emerald-line);
+  background:rgba(10,82,53,.4);
+  position:relative;display:flex;flex-direction:column;
+}
+.synthesis .term .lbl{
+  font-family:var(--sans);font-size:10px;letter-spacing:3px;color:var(--gold-muted);text-transform:uppercase;
+}
+.synthesis .term .word{
+  font-family:var(--serif);font-size:48px;color:var(--gold);font-weight:500;margin-top:10px;font-style:italic;line-height:1;
+}
+.synthesis .term .desc{
+  font-family:var(--sans);font-size:12.5px;color:var(--cream-soft);margin-top:14px;line-height:1.5;font-weight:300;
+}
+.synthesis .op{
+  display:flex;align-items:center;font-family:var(--serif);font-size:40px;color:var(--gold);font-weight:300;
+}
+.synthesis .result{
+  position:absolute;bottom:90px;left:80px;right:80px;text-align:center;
+  padding-top:24px;border-top:1px solid var(--gold-muted);
+}
+.synthesis .result .lbl{
+  font-family:var(--sans);font-size:11px;letter-spacing:4px;color:var(--gold);text-transform:uppercase;
+}
+.synthesis .result .out{
+  font-family:var(--serif);font-size:48px;color:var(--white);font-weight:400;margin-top:8px;line-height:1.15;
+}
+.synthesis .result .out .it{font-style:italic;color:var(--gold-bright);}
+
+/* ========================= SLIDE 10 — PROMISE ========================= */
+.promise .header{position:absolute;top:80px;left:80px;}
+.promise .question{
+  position:absolute;top:170px;left:80px;right:80px;
+  font-family:var(--serif);font-size:64px;color:var(--cream);font-weight:400;line-height:1.1;
+}
+.promise .question .strike{color:var(--cream-dim);text-decoration:line-through;text-decoration-color:var(--red-mark);text-decoration-thickness:1px;}
+.promise .answer{
+  position:absolute;top:380px;left:80px;right:80px;
+  font-family:var(--serif);font-size:80px;color:var(--white);font-weight:400;line-height:1.05;
+}
+.promise .answer .it{font-style:italic;color:var(--gold);}
+.promise .body{
+  position:absolute;bottom:140px;left:80px;right:600px;
+  font-family:var(--sans);font-size:15px;line-height:1.7;color:var(--cream-soft);font-weight:300;
+}
+.promise .arc-preview{
+  position:absolute;bottom:140px;right:80px;width:440px;
+  padding:24px;border:1px solid var(--gold-muted);
+}
+.promise .arc-preview .lbl{font-family:var(--sans);font-size:11px;letter-spacing:4px;color:var(--gold);text-transform:uppercase;}
+.promise .arc-preview .name{font-family:var(--serif);font-size:32px;color:var(--white);font-weight:500;margin-top:12px;}
+.promise .arc-preview .name .it{font-style:italic;color:var(--gold);}
+.promise .arc-preview ul{margin-top:14px;list-style:none;}
+.promise .arc-preview li{
+  font-family:var(--sans);font-size:13px;color:var(--cream);padding:4px 0;
+  display:flex;gap:12px;font-weight:400;
+}
+.promise .arc-preview li b{font-family:var(--serif);font-size:18px;color:var(--gold);font-weight:600;width:24px;display:inline-block;font-style:italic;}
+
+/* ========================= SLIDES 11/12/13 — ARC PILLARS ========================= */
+.arc-slide .letter-block{
+  position:absolute;left:80px;top:120px;width:380px;height:480px;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.arc-slide .arc-eyebrow{font-family:var(--sans);font-size:11px;letter-spacing:5px;color:var(--gold);text-transform:uppercase;font-weight:600;}
+.arc-slide .letter{
+  font-family:var(--serif);font-weight:400;font-size:420px;line-height:.8;color:var(--gold);
+  letter-spacing:-20px;margin-left:-20px;
+}
+.arc-slide .pillar-meta{
+  font-family:var(--sans);font-size:11px;color:var(--cream-dim);letter-spacing:3px;text-transform:uppercase;
+  padding-top:16px;border-top:1px solid var(--gold-muted);
+}
+.arc-slide .right{
+  position:absolute;right:80px;top:120px;width:600px;
+}
+.arc-slide .pillar-name{
+  font-family:var(--serif);font-size:64px;color:var(--white);font-weight:400;line-height:1;
+}
+.arc-slide .pillar-name .it{font-style:italic;color:var(--gold-bright);}
+.arc-slide .pillar-sub{
+  margin-top:18px;font-family:var(--serif);font-style:italic;font-size:22px;color:var(--gold);font-weight:400;line-height:1.4;
+}
+.arc-slide .pillar-body{
+  margin-top:24px;font-family:var(--sans);font-size:15px;line-height:1.7;color:var(--cream-soft);font-weight:300;
+}
+.arc-slide .pillar-body b{color:var(--gold-bright);font-weight:500;}
+.arc-slide .sample-box{
+  margin-top:32px;border:1px dashed var(--gold-muted);
+  padding:24px;min-height:120px;
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--sans);font-size:12px;color:var(--cream-dim);letter-spacing:3px;text-transform:uppercase;
+  background:rgba(3,49,31,.3);
+}
+
+/* ========================= SLIDE 14 — TRUST LADDER ========================= */
+.ladder .title{position:absolute;top:80px;left:80px;right:80px;}
+.ladder .title h2{font-family:var(--serif);font-size:52px;color:var(--white);font-weight:400;line-height:1.1;}
+.ladder .title h2 .it{font-style:italic;color:var(--gold);}
+.ladder .sub{margin-top:16px;font-family:var(--sans);font-size:14px;color:var(--cream-soft);font-weight:300;max-width:780px;line-height:1.6;}
+.ladder .steps{position:absolute;left:80px;right:80px;top:300px;}
+.ladder .step{
+  display:grid;grid-template-columns:80px 200px 1fr 140px;align-items:center;gap:24px;
+  padding:18px 0;border-top:1px solid var(--emerald-line);
+}
+.ladder .step:last-child{border-bottom:1px solid var(--emerald-line);}
+.ladder .step .num{font-family:var(--serif);font-style:italic;font-size:28px;color:var(--gold-muted);font-weight:500;}
+.ladder .step .role{font-family:var(--serif);font-size:26px;color:var(--white);font-weight:500;}
+.ladder .step .what{font-family:var(--sans);font-size:14px;color:var(--cream-soft);font-weight:300;line-height:1.5;}
+.ladder .step .vehicle{font-family:var(--sans);font-size:12px;color:var(--gold);letter-spacing:2px;text-transform:uppercase;font-weight:600;text-align:right;}
+.ladder .step.top .num,.ladder .step.top .role{color:var(--gold-bright);}
+
+/* ========================= SLIDE 15 — DIGITAL PRODUCTS ========================= */
+.products .title{position:absolute;top:80px;left:80px;right:80px;}
+.products .title h2{font-family:var(--serif);font-size:48px;color:var(--white);font-weight:400;}
+.products .title h2 .it{font-style:italic;color:var(--gold);}
+.products .lede{margin-top:14px;font-family:var(--sans);font-size:14px;color:var(--cream-soft);font-weight:300;max-width:760px;line-height:1.6;}
+.products .grid{
+  position:absolute;left:80px;right:80px;top:260px;bottom:120px;
+  display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:16px;
+}
+.products .card{
+  border:1px solid var(--emerald-line);padding:24px;
+  background:rgba(10,82,53,.35);position:relative;
+  display:flex;flex-direction:column;
+}
+.products .card .tag{font-family:var(--sans);font-size:10px;letter-spacing:3px;color:var(--gold-muted);text-transform:uppercase;}
+.products .card h3{font-family:var(--serif);font-size:32px;color:var(--white);font-weight:500;margin-top:8px;}
+.products .card h3 .it{font-style:italic;color:var(--gold);}
+.products .card p{font-family:var(--sans);font-size:13px;color:var(--cream-soft);font-weight:300;line-height:1.55;margin-top:10px;flex:1;}
+.products .card .stats{
+  margin-top:14px;display:flex;gap:18px;padding-top:14px;border-top:1px solid var(--emerald-line);
+}
+.products .card .stat{flex:1;}
+.products .card .stat .k{font-family:var(--sans);font-size:9px;letter-spacing:2px;color:var(--gold-muted);text-transform:uppercase;}
+.products .card .stat .v{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--gold-bright);margin-top:2px;}
+.products .sample{
+  position:absolute;bottom:24px;right:24px;
+  font-family:var(--sans);font-size:9px;color:var(--cream-dim);letter-spacing:2px;text-transform:uppercase;
+  border:1px dashed var(--gold-muted);padding:6px 10px;
+}
+
+/* ========================= SLIDE 16 — WHY NOW (NON-FINANCIAL) ========================= */
+.whynow{background:var(--emerald-deep);}
+.whynow .eyebrow-c{position:absolute;top:90px;left:80px;color:var(--red-mark);}
+.whynow .big{
+  position:absolute;top:200px;left:80px;right:80px;
+  font-family:var(--serif);font-size:88px;line-height:1.05;color:var(--white);font-weight:400;
+}
+.whynow .big .it{font-style:italic;color:var(--gold);}
+.whynow .big .strike{color:var(--cream-dim);text-decoration:line-through;text-decoration-color:var(--red-mark);text-decoration-thickness:2px;}
+.whynow .stat-row{
+  position:absolute;bottom:140px;left:80px;right:80px;
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:48px;
+  padding-top:32px;border-top:1px solid var(--gold-muted);
+}
+.whynow .stat .n{font-family:var(--serif);font-size:44px;color:var(--gold);font-weight:500;letter-spacing:-1px;line-height:1;}
+.whynow .stat .n .it{font-style:italic;}
+.whynow .stat .lbl{font-family:var(--sans);font-size:13px;color:var(--cream-soft);margin-top:10px;line-height:1.55;font-weight:300;max-width:320px;}
+
+/* ========================= SLIDE 17 — COHORT DIFFERENCE ========================= */
+.cohort .title{position:absolute;top:80px;left:80px;right:80px;}
+.cohort .title .eb{color:var(--gold);}
+.cohort .title h2{margin-top:8px;font-family:var(--serif);font-size:52px;color:var(--white);font-weight:400;line-height:1.1;}
+.cohort .title h2 .it{font-style:italic;color:var(--gold);}
+.cohort .grid{
+  position:absolute;left:80px;right:80px;top:280px;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:16px;
+}
+.cohort .card{
+  border-top:2px solid var(--gold);padding:20px 18px;
+  background:rgba(10,82,53,.4);
+  min-height:280px;display:flex;flex-direction:column;
+}
+.cohort .card .n{font-family:var(--serif);font-style:italic;font-size:32px;color:var(--gold);font-weight:500;}
+.cohort .card h3{font-family:var(--serif);font-size:24px;color:var(--white);font-weight:500;margin-top:12px;line-height:1.2;}
+.cohort .card p{font-family:var(--sans);font-size:13px;color:var(--cream-soft);font-weight:300;line-height:1.55;margin-top:12px;flex:1;}
+.cohort .closing{
+  position:absolute;bottom:120px;left:80px;right:80px;
+  font-family:var(--serif);font-style:italic;font-size:22px;color:var(--gold-bright);line-height:1.4;
+  padding-top:24px;border-top:1px solid var(--emerald-line);
+}
+
+/* ========================= SLIDE 18 — THE CHALLENGE (TIGHTENED) ========================= */
+.challenge .title{position:absolute;top:64px;left:80px;right:80px;}
+.challenge .title h2{font-family:var(--serif);font-size:48px;color:var(--white);font-weight:400;line-height:1;}
+.challenge .title h2 .it{font-style:italic;color:var(--gold);}
+.challenge .sub{margin-top:12px;font-family:var(--sans);font-size:13px;color:var(--cream-soft);font-weight:300;max-width:780px;line-height:1.55;}
+.challenge .weeks{
+  position:absolute;left:80px;right:80px;top:230px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:0;
+  border:1px solid var(--emerald-line);
+}
+.challenge .week{
+  padding:18px 20px;border-right:1px solid var(--emerald-line);
+}
+.challenge .week:last-child{border-right:none;}
+.challenge .week .wk{font-family:var(--sans);font-size:10px;letter-spacing:3px;color:var(--gold-muted);text-transform:uppercase;}
+.challenge .week .wnum{font-family:var(--serif);font-size:36px;color:var(--gold);font-weight:500;font-style:italic;line-height:1.1;}
+.challenge .week h4{font-family:var(--serif);font-size:20px;color:var(--white);font-weight:500;margin-top:10px;line-height:1.2;}
+.challenge .week ul{list-style:none;margin-top:12px;}
+.challenge .week li{
+  font-family:var(--sans);font-size:11.5px;color:var(--cream-soft);font-weight:300;line-height:1.45;
+  padding:4px 0;display:flex;gap:8px;
+}
+.challenge .week li:before{content:"\2014";color:var(--gold);flex-shrink:0;}
+.challenge .outcome{
+  position:absolute;bottom:80px;left:80px;right:80px;
+  padding:16px 22px;border:1px solid var(--gold);
+  background:rgba(201,168,76,.06);
+  display:flex;justify-content:space-between;align-items:center;gap:28px;
+}
+.challenge .outcome .lbl{font-family:var(--sans);font-size:11px;letter-spacing:4px;color:var(--gold);text-transform:uppercase;font-weight:600;white-space:nowrap;}
+.challenge .outcome .text{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--white);line-height:1.3;flex:1;}
+
+/* ========================= SLIDE 19 — OFFER (PLACEHOLDER) ========================= */
+.offer{background:var(--emerald-deep);}
+.offer .eb{position:absolute;top:90px;left:80px;}
+.offer .h{position:absolute;top:150px;left:80px;right:80px;font-family:var(--serif);font-size:72px;color:var(--white);font-weight:400;line-height:1;}
+.offer .h .it{font-style:italic;color:var(--gold);}
+.offer .placeholder{
+  position:absolute;top:300px;left:80px;right:80px;bottom:140px;
+  border:2px dashed var(--gold-muted);padding:40px;
+  display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:20px;
+  background:rgba(3,49,31,.4);
+}
+.offer .placeholder .ph-lbl{font-family:var(--sans);font-size:11px;letter-spacing:5px;color:var(--gold);text-transform:uppercase;font-weight:600;}
+.offer .placeholder .ph-text{font-family:var(--serif);font-style:italic;font-size:36px;color:var(--cream);line-height:1.4;max-width:780px;}
+.offer .placeholder .ph-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;width:100%;max-width:900px;margin-top:24px;padding-top:24px;border-top:1px solid var(--gold-muted);}
+.offer .placeholder .ph-cell .k{font-family:var(--sans);font-size:10px;letter-spacing:3px;color:var(--gold-muted);text-transform:uppercase;}
+.offer .placeholder .ph-cell .v{font-family:var(--serif);font-size:20px;color:var(--cream-dim);margin-top:6px;font-style:italic;}
+
+/* ========================= SLIDE 20 — CLOSING ========================= */
+.closing{background:var(--emerald-deep);}
+.closing .grain{position:absolute;inset:0;opacity:.05;pointer-events:none;
+  background-image:radial-gradient(var(--gold) 1px, transparent 1px);background-size:4px 4px;}
+.closing .diag{position:absolute;top:80px;left:-100px;width:600px;height:1px;background:var(--gold);transform:rotate(28deg);opacity:.5;}
+.closing .eb{position:absolute;top:120px;left:80px;}
+.closing .center{
+  position:absolute;top:50%;left:80px;right:80px;transform:translateY(-50%);
+}
+.closing .q{
+  font-family:var(--serif);font-size:96px;line-height:1.05;color:var(--white);font-weight:400;max-width:1000px;
+}
+.closing .q .it{font-style:italic;color:var(--gold-bright);}
+.closing .signature{margin-top:60px;display:flex;align-items:center;gap:24px;}
+.closing .signature .rule{width:80px;height:1px;background:var(--gold);}
+.closing .signature .name{font-family:var(--serif);font-style:italic;font-size:24px;color:var(--gold);}
+.closing .footer-cta{
+  position:absolute;bottom:90px;right:80px;text-align:right;
+}
+.closing .footer-cta .l{font-family:var(--sans);font-size:11px;letter-spacing:4px;color:var(--cream-dim);text-transform:uppercase;}
+.closing .footer-cta .b{font-family:var(--serif);font-size:28px;color:var(--gold);font-weight:500;margin-top:6px;font-style:italic;}
+
+/* === Print === */
+@media print{
+  html,body,.deck{background:#fff;padding:0;gap:0;}
+  .slide{box-shadow:none;margin:0;}
+  @page{size:1280px 720px;margin:0;}
+}
+</style>
+</head>
+<body>
+<div class="deck">
+
+<!-- ============ SLIDE 1 — COVER ============ -->
+<section class="slide cover" data-document-role="page" data-label="Cover" data-speaker-notes="Open with the title as a thesis. The asset framing is the whole game — every word on this slide is doing work.">
+  <div class="grain"></div>
+  <div class="chrome-top"></div>
+  <div class="diagonal"></div>
+  <div class="eyebrow eyebrow-top">RAFAAH.ai &nbsp;·&nbsp; The Wealth Brand</div>
+  <div class="meta-right">
+    PERSONAL BRAND COHORT &nbsp;<b>02</b><br>
+    A Launch Session by Mohammad Hassan
+  </div>
+  <div class="title-block">
+    <div class="title">
+      How to turn <span class="it">your name</span><br>
+      into a money-<br>generating asset.
+    </div>
+    <div class="lede">A 90-minute session on building a brand that compounds — without spending your life on your phone, without chasing trends, and without ever asking permission again.</div>
+  </div>
+  <div class="signature">
+    <div class="name">— Mohammad Hassan</div>
+    <div class="role">Founder · RAFAAH.ai</div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">01 / 20</div>
+</section>
+
+<!-- ============ SLIDE 2 — NOT FOR YOU (TIGHTENED) ============ -->
+<section class="slide notfor" data-document-role="page" data-label="Not for you" data-speaker-notes="Read each line slowly. Pause after the strike-through phrases. The point is to make the right people lean in by openly excluding the wrong ones.">
+  <div class="chrome-top"></div>
+  <div class="header">
+    <div class="h-title">This is <span class="strike">for everyone.</span><br><span class="it">It's not.</span></div>
+    <div class="eyebrow">Audience filter</div>
+  </div>
+  <div class="list">
+    <div class="num">i.</div>
+    <div class="row">You're fine running the <span class="accent">rat race</span> for another thirty years.</div>
+    <div class="num">ii.</div>
+    <div class="row">You accept that your income has a <span class="accent">salary ceiling</span>.</div>
+    <div class="num">iii.</div>
+    <div class="row">You're at peace with a <span class="accent">manager you dread</span> every Sunday night.</div>
+    <div class="num">iv.</div>
+    <div class="row">You'd rather trade hours for money than build <span class="accent">an asset that pays while you sleep</span>.</div>
+    <div class="num">v.</div>
+    <div class="row">You're looking for a hack — not a <span class="accent">90-day system</span>.</div>
+  </div>
+  <div class="footer">
+    <span class="keep">Stay if</span>you have a skill, a story, or a body of experience, and you want the world to know your name before it knows your title.
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">02 / 20</div>
+</section>
+
+<!-- ============ SLIDE 3 — REVEAL (SPACED OUT) ============ -->
+<section class="slide reveal" data-document-role="page" data-label="The reveal" data-speaker-notes="Land this slowly. The whole frame of the cohort hinges on the fact that they already have a brand — they're just not in control of it yet.">
+  <div class="chrome-top"></div>
+  <div class="q">A question I get every week</div>
+  <div class="question">"Do I have a personal brand?"</div>
+  <div class="answer">Yes. You already do.</div>
+  <div class="note">Your brand is <b>everything people say about you when you're not in the room.</b> The only question is whether you're the author — or whether you've left the pen with someone else.</div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">03 / 20</div>
+</section>
+
+<!-- ============ SLIDE 4 — JOURNEY ============ -->
+<section class="slide journey" data-document-role="page" data-label="My journey" data-speaker-notes="Walk through the timeline briefly. The point is not the resume — it's the through-line: every station was a new layer on the same brand.">
+  <div class="chrome-top"></div>
+  <div class="title">A decade, <span class="it">one through-line</span>.</div>
+  <div class="sub">I didn't build seven careers. I built one brand and added a new revenue layer to it each year. This is what that looked like in practice.</div>
+  <div class="track">
+    <div class="line"></div>
+    <div class="stops">
+      <div class="stop"><div class="dot"></div><div class="year">2015</div><div class="stage">Built a digital-products marketplace</div></div>
+      <div class="stop major"><div class="dot"></div><div class="year">2017</div><div class="stage">First IPO investment — 9× in a year</div></div>
+      <div class="stop"><div class="dot"></div><div class="year">2018</div><div class="stage">Yale &amp; Geneva certifications</div></div>
+      <div class="stop"><div class="dot"></div><div class="year">2019</div><div class="stage">Sharing on X (then Twitter)</div></div>
+      <div class="stop major"><div class="dot"></div><div class="year">2021</div><div class="stage">Paid courses · 2,000+ students</div></div>
+      <div class="stop"><div class="dot"></div><div class="year">2023</div><div class="stage">1:1 advisory · multi-million portfolios</div></div>
+      <div class="stop major"><div class="dot"></div><div class="year">2025</div><div class="stage">Built RAFAAH.ai — the product layer</div></div>
+    </div>
+  </div>
+  <div class="quote">Each station wasn't a new career. It was a new <em>floor</em> built on top of the same brand.</div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">04 / 20</div>
+</section>
+
+<!-- ============ SLIDE 5 — DIVIDER ============ -->
+<section class="slide divider" data-document-role="page" data-label="Three rules — divider" data-speaker-notes="Pause before this. It's a chapter break. Read the statement out loud.">
+  <div class="chrome-top"></div>
+  <div class="wrap">
+    <div class="label">Chapter one</div>
+    <div class="big">03</div>
+    <div class="statement">Rules that break <span class="it">almost everything</span><br>you've been told about personal branding.</div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">05 / 20</div>
+</section>
+
+<!-- ============ SLIDE 6 — RULE 01 ============ -->
+<section class="slide rule" data-document-role="page" data-label="Rule 01 — You are the niche" data-speaker-notes="The strike-through is the punchline. Read 'Don't pick a niche' first, then deliver 'You are the niche' as the reveal.">
+  <div class="chrome-top"></div>
+  <div class="num-col">
+    <div class="num-label">Rule</div>
+    <div class="num-big">01</div>
+    <div class="num-rail"></div>
+    <div class="num-of">One of three</div>
+  </div>
+  <div class="content">
+    <div class="dont">Don't —</div>
+    <div class="dont-line">pick a niche.</div>
+    <div class="do">Instead —</div>
+    <div class="do-line">You <span class="it">are</span> the niche.</div>
+    <div class="body">Two people in the same niche, posting nearly identical content, get radically different results. Why? Because no one follows a topic. They follow a <em>person</em> they trust inside a topic. You aren't a fitness creator. You aren't a finance creator. You are <em>you</em>, and your taste, history, and point of view are the moat.</div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">06 / 20</div>
+</section>
+
+<!-- ============ SLIDE 7 — RULE 02 ============ -->
+<section class="slide rule" data-document-role="page" data-label="Rule 02 — Build a tribe" data-speaker-notes="A funnel ends in a transaction. A tribe ends in identity. That's the difference between a sale and a customer base that recruits for you.">
+  <div class="chrome-top"></div>
+  <div class="num-col">
+    <div class="num-label">Rule</div>
+    <div class="num-big">02</div>
+    <div class="num-rail"></div>
+    <div class="num-of">Two of three</div>
+  </div>
+  <div class="content">
+    <div class="dont">Don't —</div>
+    <div class="dont-line">build a funnel.</div>
+    <div class="do">Instead —</div>
+    <div class="do-line">Build a <span class="it">tribe</span>.</div>
+    <div class="body">A funnel treats people as a lead to be converted. The relationship ends at the transaction. A tribe treats people as believers in a shared identity. The relationship begins at the transaction — and the tribe brings you the next member. A funnel scales linearly. A tribe compounds.</div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">07 / 20</div>
+</section>
+
+<!-- ============ SLIDE 8 — RULE 03 ============ -->
+<section class="slide rule" data-document-role="page" data-label="Rule 03 — Provide a solution" data-speaker-notes="The wrong question: what should I sell? The right question: what pain am I solving? When you start with the solution, the product reveals itself.">
+  <div class="chrome-top"></div>
+  <div class="num-col">
+    <div class="num-label">Rule</div>
+    <div class="num-big">03</div>
+    <div class="num-rail"></div>
+    <div class="num-of">Three of three</div>
+  </div>
+  <div class="content">
+    <div class="dont">Don't —</div>
+    <div class="dont-line">build a product.</div>
+    <div class="do">Instead —</div>
+    <div class="do-line">Provide a <span class="it">solution</span>.</div>
+    <div class="body">"What product should I sell?" is the wrong question. The right question is: "What specific pain am I solving for a specific person?" When the solution comes first, the product writes itself. When the product comes first, you spend a year polishing something nobody asked for.</div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">08 / 20</div>
+</section>
+
+<!-- ============ SLIDE 9 — SYNTHESIS (FIXED) ============ -->
+<section class="slide synthesis" data-document-role="page" data-label="The Wealth Brand" data-speaker-notes="This is the thesis slide. Pause here. The point is the difference between a salary (renewed every month) and an asset (compounds with no extra time).">
+  <div class="chrome-top"></div>
+  <div class="eyebrow eyebrow-c">The synthesis</div>
+  <div class="h">Three rules. <span class="it">One asset.</span></div>
+  <div class="equation">
+    <div class="term">
+      <div class="lbl">You — the niche</div>
+      <div class="word">You</div>
+      <div class="desc">Not a topic. Not a category. You and your distinct point of view.</div>
+    </div>
+    <div class="op">+</div>
+    <div class="term">
+      <div class="lbl">A tribe — not a funnel</div>
+      <div class="word">Tribe</div>
+      <div class="desc">Believers, not leads. They stay, advocate, and multiply.</div>
+    </div>
+    <div class="op">+</div>
+    <div class="term">
+      <div class="lbl">A solution — not a product</div>
+      <div class="word">Solution</div>
+      <div class="desc">A specific pain solved for a specific person. The product follows.</div>
+    </div>
+  </div>
+  <div class="result">
+    <div class="lbl">Equals</div>
+    <div class="out">The Wealth Brand <span class="it">— an asset that compounds.</span></div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">09 / 20</div>
+</section>
+
+<!-- ============ SLIDE 10 — PROMISE (ARC) ============ -->
+<section class="slide promise" data-document-role="page" data-label="The promise — the ARC system" data-speaker-notes="Bridge from theory to system. They've heard the thesis. Now they want to know: how do I actually do this without it eating my life?">
+  <div class="chrome-top"></div>
+  <div class="eyebrow header">The system</div>
+  <div class="question">You don't need to <span class="strike">live on your phone.</span></div>
+  <div class="answer">You need <span class="it">a system</span>.</div>
+  <div class="body">For three years I've grown a brand of tens of thousands of followers, run paid cohorts, advised on portfolios, and built a product — without spending five hours a day on social media. The reason is a framework I built called ARC.</div>
+  <div class="arc-preview">
+    <div class="lbl">Introducing</div>
+    <div class="name">ARC <span class="it">— a three-pillar system</span></div>
+    <ul>
+      <li><b>A</b> Architecture — the foundation that decides everything</li>
+      <li><b>R</b> Rhythm — the pattern that makes you unmissable</li>
+      <li><b>C</b> Compounding — the multiplier you don't pay for</li>
+    </ul>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">10 / 20</div>
+</section>
+
+<!-- ============ SLIDE 11 — ARC: ARCHITECTURE ============ -->
+<section class="slide arc-slide" data-document-role="page" data-label="ARC — Architecture" data-speaker-notes="Architecture is what 90% of creators skip. They start posting before deciding who they are, who they're for, and what they're selling. Six months later they're burnt out and confused why nothing landed.">
+  <div class="chrome-top"></div>
+  <div class="letter-block">
+    <div>
+      <div class="arc-eyebrow">Pillar one</div>
+      <div class="letter">A</div>
+    </div>
+    <div class="pillar-meta">The foundation · before any post</div>
+  </div>
+  <div class="right">
+    <div class="pillar-name"><span class="it">Architecture.</span></div>
+    <div class="pillar-sub">The six decisions you make once — so you never have to ask "what should I post today?" again.</div>
+    <div class="pillar-body">Topic. Audience. Goal. Product. Platform. Content type. Most creators skip this and end up posting into the void for two years. Architecture is what makes <b>everything downstream</b> obvious — your voice, your offer, even what to ignore. Decide once, execute for a decade.</div>
+    <div class="sample-box">Sample post · screenshot goes here</div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">11 / 20</div>
+</section>
+
+<!-- ============ SLIDE 12 — ARC: RHYTHM ============ -->
+<section class="slide arc-slide" data-document-role="page" data-label="ARC — Rhythm" data-speaker-notes="Rhythm is the unglamorous pillar. Nobody tweets about it. But it's the single biggest reason some creators look effortless and others look exhausted.">
+  <div class="chrome-top"></div>
+  <div class="letter-block">
+    <div>
+      <div class="arc-eyebrow">Pillar two</div>
+      <div class="letter">R</div>
+    </div>
+    <div class="pillar-meta">The pattern · how you show up</div>
+  </div>
+  <div class="right">
+    <div class="pillar-name"><span class="it">Rhythm.</span></div>
+    <div class="pillar-sub">The reliable, recognizable pattern that makes you — quietly — unmissable.</div>
+    <div class="pillar-body">Rhythm isn't "post every day." Rhythm is a <b>repeatable weekly pattern</b> of content types that fits your life and stacks compounding signals. The right rhythm makes one hour of work look like ten. The wrong one makes ten hours look like none.</div>
+    <div class="sample-box">Sample weekly schedule · screenshot goes here</div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">12 / 20</div>
+</section>
+
+<!-- ============ SLIDE 13 — ARC: COMPOUNDING ============ -->
+<section class="slide arc-slide" data-document-role="page" data-label="ARC — Compounding" data-speaker-notes="Compounding is the multiplier. Most creators publish and disappear. The ones who scale know how to make a single piece of content work for them for a year.">
+  <div class="chrome-top"></div>
+  <div class="letter-block">
+    <div>
+      <div class="arc-eyebrow">Pillar three</div>
+      <div class="letter">C</div>
+    </div>
+    <div class="pillar-meta">The multiplier · free reach</div>
+  </div>
+  <div class="right">
+    <div class="pillar-name"><span class="it">Compounding.</span></div>
+    <div class="pillar-sub">The multiplier you don't pay for — turning one piece of content into a hundred touchpoints.</div>
+    <div class="pillar-body">Compounding is the discipline of <b>re-cutting, re-framing, and re-distributing</b> what you've already made. The same idea becomes a post, a thread, a newsletter, a slide, a short video, a long video. The work was done once. The visibility compounds for months.</div>
+    <div class="sample-box">Sample compounding chain · screenshot goes here</div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">13 / 20</div>
+</section>
+
+<!-- ============ SLIDE 14 — TRUST LADDER ============ -->
+<section class="slide ladder" data-document-role="page" data-label="From content to income — the trust ladder" data-speaker-notes="A brand doesn't make money. Trust makes money. Each rung of this ladder is a different price of trust.">
+  <div class="chrome-top"></div>
+  <div class="title">
+    <div class="eyebrow">Monetization</div>
+    <h2>A brand doesn't make money.<br><span class="it">Trust does.</span></h2>
+    <div class="sub">Each rung of the ladder corresponds to a level of trust — and a price someone is willing to pay for it. Skip rungs, and conversion dies.</div>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <div class="num">i.</div><div class="role">Stranger</div>
+      <div class="what">Hasn't heard of you. Cost of attention: zero.</div>
+      <div class="vehicle">Free content</div>
+    </div>
+    <div class="step">
+      <div class="num">ii.</div><div class="role">Follower</div>
+      <div class="what">Recognizes you. Will trade an email for value.</div>
+      <div class="vehicle">Newsletter</div>
+    </div>
+    <div class="step">
+      <div class="num">iii.</div><div class="role">Buyer</div>
+      <div class="what">Trusts you with $20–$200. Wants a small win.</div>
+      <div class="vehicle">Digital product</div>
+    </div>
+    <div class="step">
+      <div class="num">iv.</div><div class="role">Client</div>
+      <div class="what">Trusts you with $1K–$10K. Wants transformation.</div>
+      <div class="vehicle">Cohort · advisory</div>
+    </div>
+    <div class="step top">
+      <div class="num">v.</div><div class="role">Patron</div>
+      <div class="what">Trusts you with their money or their team's career. Recurring.</div>
+      <div class="vehicle">Retainer · product</div>
+    </div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">14 / 20</div>
+</section>
+
+<!-- ============ SLIDE 15 — DIGITAL PRODUCTS ============ -->
+<section class="slide products" data-document-role="page" data-label="Digital products" data-speaker-notes="Digital products are the only thing on the ladder that scales without your time. Once shipped, the ebook sells while you sleep. The tool answers questions while you're with your kids. This is how a brand becomes an asset.">
+  <div class="chrome-top"></div>
+  <div class="title">
+    <div class="eyebrow">The asset layer</div>
+    <h2>Why digital products <span class="it">are the brand's compound interest.</span></h2>
+    <div class="lede">Everything else on the ladder costs you time per dollar. Digital products are the only layer where one hour of work earns for months — sometimes years. They're how your name becomes leverage.</div>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <div class="tag">Format 01</div>
+      <h3>The <span class="it">ebook</span></h3>
+      <p>The lowest-friction first product. Codifies your thinking, anchors your authority, and sells while you're not selling. The right ebook can pay your rent within a quarter.</p>
+      <div class="stats">
+        <div class="stat"><div class="k">Time to ship</div><div class="v">2–4 weeks</div></div>
+        <div class="stat"><div class="k">Margin</div><div class="v">~95%</div></div>
+      </div>
+      <div class="sample">Sample · screenshot</div>
+    </div>
+    <div class="card">
+      <div class="tag">Format 02</div>
+      <h3>The <span class="it">course</span></h3>
+      <p>Where your method becomes a system someone can install. Higher price, higher trust, higher transformation. Built once, sold a thousand times.</p>
+      <div class="stats">
+        <div class="stat"><div class="k">Time to ship</div><div class="v">6–10 weeks</div></div>
+        <div class="stat"><div class="k">Margin</div><div class="v">~90%</div></div>
+      </div>
+      <div class="sample">Sample · screenshot</div>
+    </div>
+    <div class="card">
+      <div class="tag">Format 03</div>
+      <h3>The <span class="it">tool</span></h3>
+      <p>A spreadsheet, calculator, template, or Notion system. Sells fast, low support, and feels indispensable the moment someone uses it twice.</p>
+      <div class="stats">
+        <div class="stat"><div class="k">Time to ship</div><div class="v">1–2 weeks</div></div>
+        <div class="stat"><div class="k">Margin</div><div class="v">~98%</div></div>
+      </div>
+      <div class="sample">Sample · screenshot</div>
+    </div>
+    <div class="card">
+      <div class="tag">Format 04</div>
+      <h3>The <span class="it">app</span></h3>
+      <p>The ceiling of the brand. Recurring revenue, defensible moat, real exit. Hardest to build — and the only one that turns the brand into a business that outgrows you.</p>
+      <div class="stats">
+        <div class="stat"><div class="k">Time to ship</div><div class="v">3–9 months</div></div>
+        <div class="stat"><div class="k">Margin</div><div class="v">recurring</div></div>
+      </div>
+      <div class="sample">Sample · screenshot</div>
+    </div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">15 / 20</div>
+</section>
+
+<!-- ============ SLIDE 16 — WHY NOW (NON-FINANCIAL) ============ -->
+<section class="slide whynow" data-document-role="page" data-label="Why now" data-speaker-notes="This is the urgency slide. AI doesn't replace people with names. It replaces people without them. Keep it about brand and visibility — not money.">
+  <div class="chrome-top"></div>
+  <div class="eyebrow eyebrow-c">Why now &nbsp;·&nbsp; the deadline nobody told you about</div>
+  <div class="big">AI replaces <span class="strike">functions</span>.<br>It does not replace <span class="it">names</span>.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n"><span class="it">12–18</span> months</div>
+      <div class="lbl">to build a recognizable brand from zero. Every month you wait is one less month of compounding.</div>
+    </div>
+    <div class="stat">
+      <div class="n"><span class="it">0</span> search results</div>
+      <div class="lbl">is what most hiring managers find when they search a quiet name today. Your name in search is the new résumé.</div>
+    </div>
+    <div class="stat">
+      <div class="n"><span class="it">1</span> window</div>
+      <div class="lbl">to be the first known voice in your corner. Once that voice is claimed, it doesn't come back.</div>
+    </div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">16 / 20</div>
+</section>
+
+<!-- ============ SLIDE 17 — COHORT DIFFERENCE ============ -->
+<section class="slide cohort" data-document-role="page" data-label="What's different in Cohort 02" data-speaker-notes="Position this against generic online courses. Four cards, four reasons this isn't another self-paced video library that nobody finishes.">
+  <div class="chrome-top"></div>
+  <div class="title">
+    <div class="eyebrow eb">Cohort 02</div>
+    <h2>What this is — <span class="it">and what it isn't.</span></h2>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <div class="n">i.</div>
+      <h3>Built with you, not watched by you</h3>
+      <p>Every session is live. Every framework is applied on your brand, in the room, the week you learn it. No "course graveyard."</p>
+    </div>
+    <div class="card">
+      <div class="n">ii.</div>
+      <h3>One-on-one reviews</h3>
+      <p>Weekly individual feedback on your posts, your offer, your positioning. Not a Discord channel where your question gets lost.</p>
+    </div>
+    <div class="card">
+      <div class="n">iii.</div>
+      <h3>A tribe, not a class</h3>
+      <p>A small cohort that becomes your first audience, your first beta users, and your peer council for the next decade.</p>
+    </div>
+    <div class="card">
+      <div class="n">iv.</div>
+      <h3>You ship, or it didn't work</h3>
+      <p>By the final week, your brand is live, your first product is shipped, and your first dollar is earned. The exit criteria is real, not a certificate.</p>
+    </div>
+  </div>
+  <div class="closing">"You won't leave with notes. You'll leave with a brand that already earns."</div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">17 / 20</div>
+</section>
+
+<!-- ============ SLIDE 18 — THE CHALLENGE (TIGHTENED) ============ -->
+<section class="slide challenge" data-document-role="page" data-label="The Challenge" data-speaker-notes="The Challenge is the implementation spine of the cohort. Day-by-day, week-by-week. They don't just learn — they build something concrete by the end.">
+  <div class="chrome-top"></div>
+  <div class="title">
+    <h2>The <span class="it">90-Day Challenge</span>.</h2>
+    <div class="sub">A day-by-day, week-by-week implementation plan running underneath every lesson. By the time the cohort ends, you haven't just understood the system — you've built your brand and shipped your first product.</div>
+  </div>
+  <div class="weeks">
+    <div class="week">
+      <div class="wk">Weeks 1–4</div>
+      <div class="wnum">01</div>
+      <h4>Foundation</h4>
+      <ul>
+        <li>Architecture decisions locked</li>
+        <li>Profile, bio, pinned post live</li>
+        <li>First 14 days of content shipped</li>
+        <li>Newsletter launched</li>
+      </ul>
+    </div>
+    <div class="week">
+      <div class="wk">Weeks 5–8</div>
+      <div class="wnum">02</div>
+      <h4>Rhythm &amp; Compounding</h4>
+      <ul>
+        <li>Weekly rhythm installed</li>
+        <li>Compounding system on autopilot</li>
+        <li>First 1,000 subscribers / followers</li>
+        <li>Tribe rituals established</li>
+      </ul>
+    </div>
+    <div class="week">
+      <div class="wk">Weeks 9–12</div>
+      <div class="wnum">03</div>
+      <h4>Product &amp; Launch</h4>
+      <ul>
+        <li>First digital product built</li>
+        <li>Sales page live</li>
+        <li>Launch sequence executed</li>
+        <li>First paying customers earned</li>
+      </ul>
+    </div>
+  </div>
+  <div class="outcome">
+    <div class="lbl">By Day 90</div>
+    <div class="text">Your brand is live, your tribe is forming, and your first product is in market — not in a Google Doc.</div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">18 / 20</div>
+</section>
+
+<!-- ============ SLIDE 19 — OFFER (PLACEHOLDER) ============ -->
+<section class="slide offer" data-document-role="page" data-label="The Offer (placeholder)" data-speaker-notes="Placeholder slide. Replace with final pricing, seat count, start date, and bonuses before the live session.">
+  <div class="chrome-top"></div>
+  <div class="eyebrow eb">The offer</div>
+  <div class="h">The <span class="it">terms</span>.</div>
+  <div class="placeholder">
+    <div class="ph-lbl">Placeholder — to be finalized</div>
+    <div class="ph-text">Investment, seats, start date and bonuses will be filled in before the live launch session.</div>
+    <div class="ph-grid">
+      <div class="ph-cell"><div class="k">Investment</div><div class="v">TBD</div></div>
+      <div class="ph-cell"><div class="k">Seats</div><div class="v">TBD</div></div>
+      <div class="ph-cell"><div class="k">Start date</div><div class="v">TBD</div></div>
+      <div class="ph-cell"><div class="k">Bonuses</div><div class="v">TBD</div></div>
+    </div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">19 / 20</div>
+</section>
+
+<!-- ============ SLIDE 20 — CLOSING ============ -->
+<section class="slide closing" data-document-role="page" data-label="Closing" data-speaker-notes="Close with the question that ties back to the title. Don't add anything after it. Let them sit with it.">
+  <div class="grain"></div>
+  <div class="chrome-top"></div>
+  <div class="diag"></div>
+  <div class="eyebrow eb">One last question</div>
+  <div class="center">
+    <div class="q">A year from now —<br>will your name be <span class="it">paying you</span>,<br>or still costing you?</div>
+    <div class="signature">
+      <div class="rule"></div>
+      <div class="name">Mohammad Hassan · RAFAAH.ai</div>
+    </div>
+  </div>
+  <div class="footer-cta">
+    <div class="l">The seats open after this session</div>
+    <div class="b">Decide before you leave the room.</div>
+  </div>
+  <div class="chrome-mark">RAFAAH.ai</div>
+  <div class="chrome-page">20 / 20</div>
+</section>
+
+</div>
+</body>
+</html>
